@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natalia Rebollo — Diseño Web, IA Aplicada &amp; Contenidos Digitales</title>
+  <meta name="description" content="Portafolio profesional de Natalia Rebollo. Diseño web editorial, inteligencia artificial generativa aplicada, identidades visuales y contenidos digitales estratégicos.">
+  <meta name="author" content="Natalia Rebollo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Natalia Rebollo — Diseño Web, IA Aplicada &amp; Contenidos Digitales">
+  <meta property="og:description" content="Experiencias web funcionales, identidades visuales y contenidos digitales impulsados por criterio estético, estrategia e IA generativa.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/perfil.jpeg">
+  <meta property="og:locale" content="es_AR">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- Navegación Superior -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Natalia Rebollo - Inicio">
+        <span class="brand-monogram" aria-hidden="true">NR</span>
+        <span class="brand-name">Natalia Rebollo</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#inicio" class="nav-link is-active">Inicio</a></li>
+          <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+          <li><a href="#enfoque" class="nav-link">Enfoque &amp; Herramientas</a></li>
+          <li><a href="#trayectoria" class="nav-link">Trayectoria</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://www.linkedin.com/in/natalia-rebollo-658a11307"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-pill"
+          aria-label="Perfil de LinkedIn de Natalia Rebollo"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        <a
+          href="https://github.com/NataliaRebollo"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-pill"
+          aria-label="Perfil de GitHub de Natalia Rebollo"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Navegación móvil">
+        <ul class="mobile-nav-links">
+          <li><a href="#inicio" class="mobile-nav-link">Inicio</a></li>
+          <li><a href="#proyectos" class="mobile-nav-link">Proyectos</a></li>
+          <li><a href="#enfoque" class="mobile-nav-link">Enfoque &amp; Herramientas</a></li>
+          <li><a href="#trayectoria" class="mobile-nav-link">Trayectoria</a></li>
+          <li><a href="#contacto" class="mobile-nav-link">Contacto</a></li>
+        </ul>
+        <div class="mobile-social-row">
+          <a href="https://www.linkedin.com/in/natalia-rebollo-658a11307" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">LinkedIn</a>
+          <a href="https://github.com/NataliaRebollo" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Inicio -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Diseño Web &bull; Inteligencia Artificial Aplicada &bull; Contenidos Digitales &amp; Innovación
+          </p>
+
+          <h1 class="hero-title">Natalia Rebollo</h1>
+
+          <p class="hero-subtitle">
+            Licenciada en Tecnologías Digitales <span class="subtitle-note">(1 materia pendiente)</span>
+            <span class="subtitle-sep" aria-hidden="true">|</span>
+            Analista en Sistemas
+          </p>
+
+          <p class="hero-description">
+            Combino criterio estético, estrategia digital e inteligencia artificial generativa para diseñar experiencias web funcionales, identidades visuales y contenidos que conectan con las personas. Respaldada por 19 años de trayectoria en entornos tecnológicos regulados y el desarrollo de soluciones digitales para marcas y emprendimientos.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#proyectos" class="btn btn-primary">
+              <span>Ver proyectos</span>
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/>
+                <path d="m13 6 6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="#contacto" class="btn btn-secondary">Contactar</a>
+          </div>
+
+          <div class="hero-highlights" aria-label="Hitos clave">
+            <div class="highlight-item">
+              <span class="highlight-number">19+</span>
+              <span class="highlight-label">Años en entornos tecnológicos</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-number">SNA</span>
+              <span class="highlight-label">Co-fundadora &amp; Diseño Digital</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-number">IA + UX</span>
+              <span class="highlight-label">Estética, web &amp; contenido</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal reveal-delay-1">
+          <div class="portrait-frame">
+            <div class="portrait-accent" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img
+                src="img/perfil.jpeg"
+                alt="Retrato profesional de Natalia Rebollo"
+                class="portrait-img"
+                width="800"
+                height="1000"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="portrait-badge">
+              <span class="portrait-badge-dot" aria-hidden="true"></span>
+              <span>Disponible para proyectos digitales</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos Destacados -->
+    <section class="section section-projects" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-text">
+            <span class="section-kicker">01 — Selección de trabajos</span>
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <p class="section-lead">
+              Soluciones digitales pensadas con foco en identidad visual, claridad funcional y experiencia fluida en cada dispositivo.
+            </p>
+          </div>
+
+          <div class="project-filters" role="tablist" aria-label="Filtrar proyectos por categoría">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              Todos <span class="filter-count">5</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+              Sitios Web &amp; Marcas <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
+              Invitaciones Digitales <span class="filter-count">3</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bloque 1: Proyectos Web (Formato Horizontal 16:9) -->
+        <div class="projects-group" data-group="web">
+          <div class="projects-group-label reveal">
+            <span class="group-line" aria-hidden="true"></span>
+            <span>Experiencias Web &amp; Identidad de Marca — Vista Escritorio (16:9)</span>
+          </div>
+
+          <div class="projects-grid-web">
+            <!-- Proyecto 1: Diagonal Alfajores -->
+            <article class="project-card project-card--web reveal" data-category="web">
+              <div class="media-stage media-stage--web">
+                <div class="browser-chrome" aria-hidden="true">
+                  <div class="browser-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="browser-url">diagonalartesanal.com.ar</div>
+                </div>
+                <div class="video-container video-container--16x9">
+                  <video
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    preload="metadata"
+                    aria-label="Demostración en video del sitio web Diagonal Alfajores"
+                  >
+                    <source src="img/diagonal-alfajores.mp4" type="video/mp4">
+                  </video>
+                  <button
+                    type="button"
+                    class="video-expand-btn"
+                    data-video-src="img/diagonal-alfajores.mp4"
+                    data-video-title="Diagonal Alfajores"
+                    data-video-aspect="landscape"
+                    aria-label="Ampliar video de Diagonal Alfajores"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M15 3h6v6"/>
+                      <path d="M9 21H3v-6"/>
+                      <path d="M21 3l-7 7"/>
+                      <path d="M3 21l7-7"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">E-Commerce &amp; Identidad Visual</span>
+                  <span class="project-format">Web Escritorio</span>
+                </div>
+                <h3 class="project-title">Diagonal Alfajores</h3>
+                <p class="project-description">
+                  Diseño visual y desarrollo de tienda e-commerce artesanal en Berisso. Creación de identidad estética en negro, dorado y blanco, catálogo de productos, integración de promociones y optimización SEO.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">E-Commerce</span>
+                  <span class="tag">Identidad Visual</span>
+                  <span class="tag">Catálogo &amp; Promos</span>
+                  <span class="tag">SEO</span>
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://diagonalartesanal.com.ar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    <span>Visitar diagonalartesanal.com.ar</span>
+                    <svg class="icon-ext" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7"/>
+                      <path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Proyecto 2: SNA -->
+            <article class="project-card project-card--web reveal reveal-delay-1" data-category="web">
+              <div class="media-stage media-stage--web">
+                <div class="browser-chrome" aria-hidden="true">
+                  <div class="browser-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="browser-url">snactualizados.com</div>
+                </div>
+                <div class="video-container video-container--16x9">
+                  <video
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    preload="metadata"
+                    aria-label="Demostración en video del sitio web SNA Sistemas y Negocios Actualizados"
+                  >
+                    <source src="img/sna.mp4" type="video/mp4">
+                  </video>
+                  <button
+                    type="button"
+                    class="video-expand-btn"
+                    data-video-src="img/sna.mp4"
+                    data-video-title="SNA – Sistemas y Negocios Actualizados"
+                    data-video-aspect="landscape"
+                    aria-label="Ampliar video de SNA – Sistemas y Negocios Actualizados"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M15 3h6v6"/>
+                      <path d="M9 21H3v-6"/>
+                      <path d="M21 3l-7 7"/>
+                      <path d="M3 21l7-7"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">Co-fundadora &amp; Estrategia Digital</span>
+                  <span class="project-format">Web Escritorio</span>
+                </div>
+                <h3 class="project-title">SNA – Sistemas y Negocios Actualizados</h3>
+                <p class="project-description">
+                  Co-fundadora y responsable de diseño web, identidad de marca (paleta crema, chocolate y verde esmeralda), estrategia en redes sociales y producción de Reels/contenidos visuales con IA generativa.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Diseño Web</span>
+                  <span class="tag">Branding</span>
+                  <span class="tag">Redes Sociales</span>
+                  <span class="tag">Reels con IA</span>
+                </div>
+                <div class="project-footer">
+                  <a
+                    href="https://snactualizados.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    <span>Visitar snactualizados.com</span>
+                    <svg class="icon-ext" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7"/>
+                      <path d="M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Bloque 2: Invitaciones Digitales (Formato Vertical 9:16) -->
+        <div class="projects-group" data-group="mobile">
+          <div class="projects-group-label reveal">
+            <span class="group-line" aria-hidden="true"></span>
+            <span>Experiencias Móviles Interactivas — Invitaciones Digitales (9:16)</span>
+          </div>
+
+          <div class="projects-grid-mobile">
+            <!-- Proyecto 3: Noche Plateada -->
+            <article class="project-card project-card--mobile reveal" data-category="mobile">
+              <div class="media-stage media-stage--mobile">
+                <div class="phone-mockup">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="video-container video-container--9x16">
+                    <video
+                      autoplay
+                      loop
+                      muted
+                      playsinline
+                      preload="metadata"
+                      aria-label="Demostración en video de la invitación digital Noche Plateada"
+                    >
+                      <source src="img/40Nadia.mp4" type="video/mp4">
+                    </video>
+                    <button
+                      type="button"
+                      class="video-expand-btn"
+                      data-video-src="img/40Nadia.mp4"
+                      data-video-title="Invitación Digital «Noche Plateada»"
+                      data-video-aspect="portrait"
+                      aria-label="Ampliar video de Invitación Digital Noche Plateada"
+                    >
+                      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h6v6"/>
+                        <path d="M9 21H3v-6"/>
+                        <path d="M21 3l-7 7"/>
+                        <path d="M3 21l7-7"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">Invitación Interactiva</span>
+                  <span class="project-format">Móvil 9:16</span>
+                </div>
+                <h3 class="project-title">Invitación Digital &ldquo;Noche Plateada&rdquo;</h3>
+                <p class="project-description">
+                  Diseño de tarjeta web interactiva para evento con estética elegante en negro y plata, mapa de ubicación, confirmación de asistencia y álbum de fotos colaborativo en vivo.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Estética Negro &amp; Plata</span>
+                  <span class="tag">RSVP</span>
+                  <span class="tag">Álbum en Vivo</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Proyecto 4: Kawaii Summer Party -->
+            <article class="project-card project-card--mobile reveal reveal-delay-1" data-category="mobile">
+              <div class="media-stage media-stage--mobile">
+                <div class="phone-mockup">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="video-container video-container--9x16">
+                    <video
+                      autoplay
+                      loop
+                      muted
+                      playsinline
+                      preload="metadata"
+                      aria-label="Demostración en video de la invitación digital Kawaii Summer Party"
+                    >
+                      <source src="img/Cumple10.mp4" type="video/mp4">
+                    </video>
+                    <button
+                      type="button"
+                      class="video-expand-btn"
+                      data-video-src="img/Cumple10.mp4"
+                      data-video-title="Invitación Digital «Kawaii Summer Party»"
+                      data-video-aspect="portrait"
+                      aria-label="Ampliar video de Invitación Digital Kawaii Summer Party"
+                    >
+                      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h6v6"/>
+                        <path d="M9 21H3v-6"/>
+                        <path d="M21 3l-7 7"/>
+                        <path d="M3 21l7-7"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">Experiencia Temática</span>
+                  <span class="project-format">Móvil 9:16</span>
+                </div>
+                <h3 class="project-title">Invitación Digital &ldquo;Kawaii Summer Party&rdquo;</h3>
+                <p class="project-description">
+                  Experiencia web temática infantil con pantalla de bienvenida interactiva, música, información del evento y estética visual personalizada.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Bienvenida Interactiva</span>
+                  <span class="tag">Audio Integrado</span>
+                  <span class="tag">Diseño a Medida</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Proyecto 5: 15 Años India -->
+            <article class="project-card project-card--mobile reveal reveal-delay-2" data-category="mobile">
+              <div class="media-stage media-stage--mobile">
+                <div class="phone-mockup">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="video-container video-container--9x16">
+                    <video
+                      autoplay
+                      loop
+                      muted
+                      playsinline
+                      preload="metadata"
+                      aria-label="Demostración en video de la invitación digital 15 Años India"
+                    >
+                      <source src="img/india-15.mp4" type="video/mp4">
+                    </video>
+                    <button
+                      type="button"
+                      class="video-expand-btn"
+                      data-video-src="img/india-15.mp4"
+                      data-video-title="Invitación Digital «15 Años India»"
+                      data-video-aspect="portrait"
+                      aria-label="Ampliar video de Invitación Digital 15 Años India"
+                    >
+                      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h6v6"/>
+                        <path d="M9 21H3v-6"/>
+                        <path d="M21 3l-7 7"/>
+                        <path d="M3 21l7-7"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category">Evento &amp; Fiesta de 15</span>
+                  <span class="project-format">Móvil 9:16</span>
+                </div>
+                <h3 class="project-title">Invitación Digital &ldquo;15 Años India&rdquo;</h3>
+                <p class="project-description">
+                  Diseño de invitación web moderna y dinámica para fiesta de 15 años, optimizada para celulares con secciones interactivas y galería de fotos.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Mobile First</span>
+                  <span class="tag">Secciones Interactivas</span>
+                  <span class="tag">Galería de Fotos</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enfoque & Herramientas -->
+    <section class="section section-approach" id="enfoque">
+      <div class="container">
+        <div class="section-header section-header--centered reveal">
+          <span class="section-kicker">02 — Metodología &amp; Ecosistema</span>
+          <h2 class="section-title">Enfoque &amp; Herramientas</h2>
+          <p class="section-lead">
+            Tres pilares integrados para transformar ideas en presencia digital coherente, visualmente cuidada y orientada a resultados.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pilar 1 -->
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="2"/>
+                  <path d="M8 20h8"/>
+                  <path d="M12 18v2"/>
+                  <path d="M7 9h4"/>
+                  <path d="M7 13h10"/>
+                </svg>
+              </div>
+              <span class="pillar-index">01</span>
+            </div>
+            <h3 class="pillar-title">Diseño Web &amp; UX</h3>
+            <p class="pillar-text">
+              Sitios editoriales, tiendas online y experiencias móviles claras, rápidas y pensadas para que cada visita sea intuitiva.
+            </p>
+            <ul class="tool-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>WordPress</li>
+              <li>Diseño responsivo</li>
+              <li>Google Antigravity</li>
+              <li>SEO</li>
+            </ul>
+          </article>
+
+          <!-- Pilar 2 -->
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-top">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.2L19 10l-5.1 1.8L12 17l-1.9-5.2L5 10l5.1-1.8L12 3z"/>
+                  <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/>
+                </svg>
+              </div>
+              <span class="pillar-index">02</span>
+            </div>
+            <h3 class="pillar-title">IA Generativa &amp; Contenido Visual</h3>
+            <p class="pillar-text">
+              Producción ágil de piezas audiovisuales, identidad visual y recursos creativos asistidos por inteligencia artificial con criterio estético humano.
+            </p>
+            <ul class="tool-list">
+              <li>Canva</li>
+              <li>CapCut</li>
+              <li>Creación de Reels</li>
+              <li>Generación de imágenes y avatares con IA</li>
+            </ul>
+          </article>
+
+          <!-- Pilar 3 -->
+          <article class="pillar-card reveal reveal-delay-2">
+            <div class="pillar-top">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="m16.2 7.8-2.6 6.4-6.4 2.6 2.6-6.4 6.4-2.6z"/>
+                </svg>
+              </div>
+              <span class="pillar-index">03</span>
+            </div>
+            <h3 class="pillar-title">Estrategia &amp; Gestión Digital</h3>
+            <p class="pillar-text">
+              Planificación, lectura de métricas y visión funcional para alinear cada acción digital con los objetivos reales del negocio.
+            </p>
+            <ul class="tool-list">
+              <li>Community Management</li>
+              <li>Metricool</li>
+              <li>Metodologías ágiles</li>
+              <li>Análisis funcional</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trayectoria & Formación -->
+    <section class="section section-timeline" id="trayectoria">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-text">
+            <span class="section-kicker">03 — Recorrido Profesional &amp; Académico</span>
+            <h2 class="section-title">Trayectoria &amp; Formación</h2>
+            <p class="section-lead">
+              Un puente sólido entre la experiencia institucional en entornos tecnológicos regulados, el emprendimiento digital y la formación continua.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-columns">
+          <!-- Columna Experiencia -->
+          <div class="timeline-col reveal">
+            <div class="timeline-col-header">
+              <span class="timeline-col-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="7" width="18" height="13" rx="2"/>
+                  <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                </svg>
+              </span>
+              <h3>Experiencia Profesional</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-marker timeline-marker--accent" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <div class="timeline-card-top">
+                    <span class="timeline-badge">Actualidad</span>
+                    <span class="timeline-org">SNA — Sistemas y Negocios Actualizados</span>
+                  </div>
+                  <h4 class="timeline-role">Co-fundadora &amp; Responsable de Diseño Digital</h4>
+                  <p class="timeline-desc">
+                    Dirección de identidad visual, diseño web, estrategia en redes sociales y generación de contenidos audiovisuales con IA generativa para marcas y emprendimientos.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <div class="timeline-card-top">
+                    <span class="timeline-badge timeline-badge--gold">19 años de trayectoria</span>
+                    <span class="timeline-org">IPLYC</span>
+                  </div>
+                  <h4 class="timeline-role">Instituto Provincial de Lotería y Casinos</h4>
+                  <p class="timeline-desc">
+                    Extensa experiencia en entornos tecnológicos regulados, análisis de procesos, gestión de calidad, trabajo interdisciplinario y soluciones orientadas a la confiabilidad operativa.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Columna Formación -->
+          <div class="timeline-col reveal reveal-delay-1">
+            <div class="timeline-col-header">
+              <span class="timeline-col-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </span>
+              <h3>Formación &amp; Capacitación</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-marker timeline-marker--accent" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <div class="timeline-card-top">
+                    <span class="timeline-badge">En curso &bull; 1 materia pendiente</span>
+                    <span class="timeline-org">UniCABA</span>
+                  </div>
+                  <h4 class="timeline-role">Licenciatura en Tecnologías Digitales</h4>
+                  <p class="timeline-desc">
+                    Formación universitaria enfocada en transformación digital, innovación tecnológica, diseño de soluciones y gestión estratégica de proyectos digitales.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <div class="timeline-card-top">
+                    <span class="timeline-badge timeline-badge--gold">Actualización continua</span>
+                    <span class="timeline-org">Especializaciones</span>
+                  </div>
+                  <h4 class="timeline-role">Capacitaciones Estratégicas &amp; Digitales</h4>
+                  <ul class="timeline-bullets">
+                    <li>Inteligencia Artificial Aplicada al Diseño Digital</li>
+                    <li>Diseño Web</li>
+                    <li>Marketing Digital</li>
+                    <li>Oratoria en el Sector Público</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <div class="timeline-card">
+                  <div class="timeline-card-top">
+                    <span class="timeline-badge timeline-badge--neutral">Título de Grado Terciario</span>
+                    <span class="timeline-org">ISFT N&deg; 12</span>
+                  </div>
+                  <h4 class="timeline-role">Técnica Superior en Análisis de Sistemas</h4>
+                  <p class="timeline-desc">
+                    Base sólida en análisis funcional, relevamiento de requerimientos y estructuración de sistemas informáticos.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section-contact" id="contacto">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-ornament" aria-hidden="true"></div>
+          <span class="section-kicker">04 — Conversemos</span>
+          <h2 class="contact-title">¿Creamos algo memorable juntos?</h2>
+          <p class="contact-lead">
+            Si buscás potenciar tu presencia web, renovar tu identidad digital o sumar contenidos estratégicos con inteligencia artificial, escribime y coordinamos una charla.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:nataliareboll@gmail.com" class="btn btn-primary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              <span>Escribirme por email</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/natalia-rebollo-658a11307"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-lg"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>Conectar en LinkedIn</span>
+            </a>
+
+            <a
+              href="https://snactualizados.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-lg"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3.6 9h16.8"/>
+                <path d="M3.6 15h16.8"/>
+                <path d="M12 3a14 14 0 0 1 0 18"/>
+                <path d="M12 3a14 14 0 0 0 0 18"/>
+              </svg>
+              <span>Visitar snactualizados.com</span>
+            </a>
+          </div>
+
+          <div class="contact-email-copy">
+            <span class="email-label">Correo directo:</span>
+            <button
+              type="button"
+              class="copy-email-btn"
+              id="copy-email-btn"
+              data-email="nataliareboll@gmail.com"
+              aria-label="Copiar dirección de correo nataliareboll@gmail.com"
+            >
+              <span>nataliareboll@gmail.com</span>
+              <svg class="icon-copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+            </button>
+            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram brand-monogram--sm" aria-hidden="true">NR</span>
+        <div>
+          <p class="footer-name">Natalia Rebollo</p>
+          <p class="footer-tagline">Diseño Web &bull; IA Aplicada &bull; Contenidos Digitales</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:nataliareboll@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/natalia-rebollo-658a11307" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/NataliaRebollo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://snactualizados.com" target="_blank" rel="noopener noreferrer">snactualizados.com</a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Natalia Rebollo. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal / Lightbox para ver videos ampliados -->
+  <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" hidden>
+    <div class="video-modal-backdrop" data-close-modal></div>
+    <div class="video-modal-dialog" id="video-modal-dialog">
+      <div class="video-modal-header">
+        <h3 class="video-modal-title" id="video-modal-title">Vista previa del proyecto</h3>
+        <button type="button" class="video-modal-close" data-close-modal aria-label="Cerrar vista previa">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="video-modal-body">
+        <video id="video-modal-player" controls autoplay loop muted playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
